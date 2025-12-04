@@ -63,7 +63,8 @@ plt.show()
 
 
 ## Tabular Column
-![WhatsApp Image 2025-12-03 at 13 11 26_d64adefe](https://github.com/user-attachments/assets/302f2216-eb5a-4985-8878-2d0a7aea0353)
+
+![exp 7](https://github.com/user-attachments/assets/d1b13aa6-5b8b-4226-8e75-f33e99ecc34e)
 
 
 Result
